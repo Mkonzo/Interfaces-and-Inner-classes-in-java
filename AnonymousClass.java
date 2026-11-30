@@ -1,4 +1,4 @@
-public class Anonymous {
+public class AnonymousClass {
     public void makeSound(){
         System.out.println("Animal sound");
     }
